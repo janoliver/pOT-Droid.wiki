@@ -9,6 +9,8 @@
 > Hab ein Samsung Galaxy s+ und Android ist 2.3.6.
 
 > Ansonsten super tolle App vielen dank dafür!
+
 -----
+
 > Ein Wunsch für pOT Droid: Dieses "Herunterziehen und zum Aktualisieren loslassen" - gerade in der Threadübersicht, wo es keinen Button zum Aktualisieren gibt. 
 > Fändsch geil 
