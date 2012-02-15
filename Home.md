@@ -1,3 +1,3 @@
 Welcome to the pOT-Droid wiki!
 
-[Vorschläge für Features][suggestions]
+[Vorschläge für Features][Vorschläge-für-features]
